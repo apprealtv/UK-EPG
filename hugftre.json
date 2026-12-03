@@ -259,25 +259,11 @@
     "category": "News"
   },
   {
-    "channel_id": "261.dstv_com",
-    "name": "1KZN",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/1KZ.png",
-    "category": "Local"
-  },
-  {
     "channel_id": "411.dstv_com",
     "name": "Bloomberg Television",
     "streamUrl": "https://bloomberg.com/media-manifest/streams/us.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/BLO.png",
     "category": "News"
-  },
-  {
-    "channel_id": "263.dstv_com",
-    "name": "Cape Town TV",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/CTV.png",
-    "category": "Local"
   },
   {
     "channel_id": "409.dstv_com",
@@ -299,13 +285,6 @@
     "streamUrl": "https://streams.sofast.tv/euronewsen/live/eds/euronews-en/25017/euronews-en.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/EN1.png",
     "category": "News"
-  },
-  {
-    "channel_id": "341.dstv_com",
-    "name": "FAITH",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TBK.png",
-    "category": "Religious"
   },
   {
     "channel_id": "314.dstv_com",
@@ -343,13 +322,6 @@
     "category": "News"
   },
   {
-    "channel_id": "251.dstv_com",
-    "name": "Soweto TV",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/STV.png",
-    "category": "Local"
-  },
-  {
     "channel_id": "216.dstv_com",
     "name": "SuperSport School HD",
     "streamUrl": "https://sabctretasch.cdn.mangomolo.com/ssch/smil:ssch.stream.smil/chunklist_b1600000_t64NzIwcA==.m3u8",
@@ -376,13 +348,6 @@
     "streamUrl": "https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/T26.png",
     "category": "Music"
-  },
-  {
-    "channel_id": "262.dstv_com",
-    "name": "Tshwane TV",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TSH.png",
-    "category": "Local"
   },
   {
     "channel_id": "437.dstv_com",

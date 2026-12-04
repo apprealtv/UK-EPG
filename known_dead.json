@@ -1,12 +1,5 @@
 [
   {
-    "channel_id": "303.dstv_com",
-    "name": "Disney Channel",
-    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
-    "category": "Kids"
-  },
-  {
     "channel_id": "181.dstv_com",
     "name": "National Geographic Channel",
     "streamUrl": "http://40.160.24.53/NAT_GEO/index.m3u8",
@@ -21,6 +14,13 @@
     "category": "Documentary"
   },
   {
+    "channel_id": "303.dstv_com",
+    "name": "Disney Channel",
+    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
+    "category": "Kids"
+  },
+  {
     "channel_id": "342.dstv_com",
     "name": "Day Star",
     "streamUrl": "https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/ApFvejWjRVUzPbyYzS8d9g/1776816000/master_mpegts.m3u8",
@@ -28,73 +28,10 @@
     "category": "Religious"
   },
   {
-    "channel_id": "128.dstv_com",
-    "name": "SS WWE",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118032.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WWE.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "207.dstv_com",
-    "name": "SS Kickoff",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "212.dstv_com",
     "name": "SS Cricket",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "209.dstv_com",
-    "name": "SS Action",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD7.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "145.dstv_com",
-    "name": "kykNET & Kie",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "206.dstv_com",
-    "name": "SS Football Plus",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/9HD.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "208.dstv_com",
-    "name": "SS Africa",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102645.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/34S.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "117.dstv_com",
-    "name": "Universal TV",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118023.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "157.dstv_com",
-    "name": "Moja Love",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391810.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MOH.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "200.dstv_com",
-    "name": "SS Blits",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102638.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SSZ.png",
     "category": "Sports"
   },
   {
@@ -105,11 +42,11 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "112.dstv_com",
-    "name": "Studio Universal",
-    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734862.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SUH.png",
-    "category": "Mzansi"
+    "channel_id": "341.dstv_com",
+    "name": "FAITH",
+    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TBK.png",
+    "category": "Religious"
   },
   {
     "channel_id": "251.dstv_com",
@@ -117,13 +54,6 @@
     "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/STV.png",
     "category": "Local"
-  },
-  {
-    "channel_id": "341.dstv_com",
-    "name": "FAITH",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TBK.png",
-    "category": "Religious"
   },
   {
     "channel_id": "261.dstv_com",

@@ -474,5 +474,12 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535550.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH2.png",
     "category": "Sports"
+  },
+  {
+    "channel_id": "128.dstv_com",
+    "name": "SS WWE",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118032.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WWE.png",
+    "category": "Sports"
   }
 ]

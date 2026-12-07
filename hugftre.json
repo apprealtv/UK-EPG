@@ -427,13 +427,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "208.dstv_com",
-    "name": "SS Africa",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102645.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/34S.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "203.dstv_com",
     "name": "SS Premier League",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102642.m3u8",
@@ -488,13 +481,6 @@
     "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734834.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MCH.png",
     "category": "Mzansi"
-  },
-  {
-    "channel_id": "206.dstv_com",
-    "name": "SS Football Plus",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/9HD.png",
-    "category": "Sports"
   },
   {
     "channel_id": "212.dstv_com",

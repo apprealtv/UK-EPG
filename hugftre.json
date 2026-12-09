@@ -441,13 +441,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "205.dstv_com",
-    "name": "SS Football",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "191.dstv_com",
     "name": "SABC 1 HD",
     "streamUrl": "https://api.bobtvafrica.site/v1/manual/live/121929/play.m3u8",
@@ -462,13 +455,6 @@
     "category": "Local"
   },
   {
-    "channel_id": "201.dstv_com",
-    "name": "SS Grandstand",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "203.dstv_com",
     "name": "SS Premier League",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102642.m3u8",
@@ -480,13 +466,6 @@
     "name": "SS PSL",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535550.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH2.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "215.dstv_com",
-    "name": "SS Motorsport",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102653.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E30.png",
     "category": "Sports"
   },
   {
@@ -504,13 +483,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "212.dstv_com",
-    "name": "SS Cricket",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "206.dstv_com",
     "name": "SS Football Plus",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
@@ -523,13 +495,6 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102645.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/34S.png",
     "category": "Sports"
-  },
-  {
-    "channel_id": "112.dstv_com",
-    "name": "Studio Universal",
-    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734862.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SUH.png",
-    "category": "Mzansi"
   },
   {
     "channel_id": "108.dstv_com",
@@ -550,13 +515,6 @@
     "name": "SS Action",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD7.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "200.dstv_com",
-    "name": "SS Blits",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102638.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SSZ.png",
     "category": "Sports"
   },
   {

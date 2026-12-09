@@ -474,5 +474,26 @@
     "streamUrl": "http://line.krishkaz.com/live/GabrielPetrozziello/CD1551/1458484.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/KHD.png",
     "category": "Mzansi"
+  },
+  {
+    "channel_id": "209.dstv_com",
+    "name": "SS Action",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD7.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "200.dstv_com",
+    "name": "SS Blits",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102638.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SSZ.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "211.dstv_com",
+    "name": "SS Rugby",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
+    "category": "Sports"
   }
 ]

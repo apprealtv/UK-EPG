@@ -2,224 +2,224 @@
   {
     "channel_id": "ComedyCentral.uk",
     "name": "Comedy Central",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1170580.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1170581.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4056.png",
     "category": "UK"
   },
   {
     "channel_id": "ITV1.HD.uk",
     "name": "ITV 1 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394403.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394403.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6504.png",
     "category": "UK"
   },
   {
     "channel_id": "ITV2.HD.uk",
     "name": "ITV 2 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394401.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394401.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6532.png",
     "category": "UK"
   },
   {
     "channel_id": "ITV3.HD.uk",
     "name": "ITV 3 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394399.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394399.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6533.png",
     "category": "UK"
   },
   {
     "channel_id": "ITV4.HD.uk",
     "name": "ITV 4 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394397.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394397.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6534.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.ActionHD.uk",
     "name": "Sky Sports Action UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394547.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394547.m3u8?_vegeta_refresh=1796835206956",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4022.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySpCricket.HD.uk",
     "name": "Sky Sports Cricket",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394545.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394545.m3u8?_vegeta_refresh=1796836150458",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4081.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.F1.HD.uk",
     "name": "Sky Sports F1 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394543.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394543.m3u8?_vegeta_refresh=1796835870923",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.Fball.HD.uk",
     "name": "Sky Sports Football UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394543.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394555.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3939.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.Golf.HD.uk",
     "name": "Sky Sports Golf UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1198277.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1198277.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4026.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySpMainEvHD.uk",
     "name": "Sky Sports Main Event",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394553.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394553.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4002.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.Mix.HD.uk",
     "name": "Sky Sports Mix UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394551.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394551.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4090.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.News.HD.uk",
     "name": "Sky Sports News UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394559.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394559.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4049.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.PL.HD.uk",
     "name": "SKY SPORTS PREMIER LEAGUE",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394557.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394557.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.Racing.HD.uk",
     "name": "SKY SPORTS RACING UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1198276.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1198276.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4032.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp.Tennis.HD.uk",
     "name": "SKY SPORTS TENNIS UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/394549.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/394549.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1284.png",
     "category": "UK"
   },
   {
     "channel_id": "SkySp+.uk",
     "name": "SKY SPORTS+ PLUS",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/870313.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/870313.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3839.png",
     "category": "UK"
   },
   {
     "channel_id": "TNT.Sports.1.HD.uk",
     "name": "TNT SPORTS 1 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1311899.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1311899.m3u8",
     "logo": "https://tv.assets.pressassociation.io/f55b110f-8046-5273-a249-badfe915e918.png",
     "category": "UK"
   },
   {
     "channel_id": "TNT.Sports.2.HD.uk",
     "name": "TNT SPORTS 2 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1311900.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1311900.m3u8",
     "logo": "https://tv.assets.pressassociation.io/77f422fa-d4a2-5687-953c-34f4da7d8b91.png",
     "category": "UK"
   },
   {
     "channel_id": "TNT.Sports.3.HD.uk",
     "name": "TNT SPORTS 3 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1311901.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1311901.m3u8",
     "logo": "https://tv.assets.pressassociation.io/75c9df5d-d2d8-5d04-92ac-d9973c082c72.png",
     "category": "UK"
   },
   {
     "channel_id": "TNT.Sports.4.HD.uk",
     "name": "TNT SPORTS 4 UK",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/1311902.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/1311902.m3u8",
     "logo": "https://tv.assets.pressassociation.io/056d00c0-1629-5388-857c-f1a9ebdec5b8.png",
     "category": "UK"
   },
   {
     "channel_id": "Premier.Sports.1.HD.uk",
     "name": "Premier Sports 1",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/833946.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/827990.m3u8",
     "logo": "https://cdn.tv-guide.future.sensi.link/images/channel/02fe4bd6-cea9-5696-8025-d81cdb571639/logo.png",
     "category": "UK"
   },
   {
     "channel_id": "Premier.Sports.2.HD.uk",
     "name": "Premier Sports 2",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/833945.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/827989.m3u8",
     "logo": "https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png",
     "category": "UK"
   },
   {
     "channel_id": "341",
     "name": "Sky Sport 1 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809379.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809379.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19161511-tqw32kvh47lami06.png",
     "category": "NZ"
   },
   {
     "channel_id": "358",
     "name": "Sky Sport 2 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809378.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809378.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19161545-kw0ruhxwjmpgiuti.png",
     "category": "NZ"
   },
   {
     "channel_id": "354",
     "name": "Sky Sport 3 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809377.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809377.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2026/02/23010106-0pqphu5vfxjtm3tw.png",
     "category": "NZ"
   },
   {
     "channel_id": "345",
     "name": "Sky Sport 4 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809376.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809376.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2026/08/03015059-dhti29e9wfzjphzy.png",
     "category": "NZ"
   },
   {
     "channel_id": "342",
     "name": "Sky Sport 5 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809375.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809375.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2024/08/13234528-13gnvj7boqwjkr6w.png",
     "category": "NZ"
   },
   {
     "channel_id": "359",
     "name": "Sky Sport 6 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809374.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809374.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2024/08/13234703-xmwnwgow2g0wg0gu.png",
     "category": "NZ"
   },
   {
     "channel_id": "357",
     "name": "Sky Sport 7 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809373.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809373.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2024/08/13234750-mq2qwphavqfh6rot.png",
     "category": "NZ"
   },
   {
     "channel_id": "355",
     "name": "Sky Sport Premier League",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809372.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809372.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2026/10/02012413-amguwhm8tul3hzn2.png",
     "category": "NZ"
   },
   {
     "channel_id": "356",
     "name": "Sky Sport 9 NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809371.m3u8",
+    "streamUrl": "http://mag.tivi-one-iptv.net/live/6KULGR/93RP8N/809371.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2024/08/13234955-8epqsvslkmwhcmk7.png",
     "category": "NZ"
   },

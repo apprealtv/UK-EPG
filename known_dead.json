@@ -7,18 +7,18 @@
     "category": "Documentary"
   },
   {
-    "channel_id": "182.dstv_com",
-    "name": "NatGeo Wild",
-    "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
-    "category": "Documentary"
-  },
-  {
     "channel_id": "303.dstv_com",
     "name": "Disney Channel",
     "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
     "category": "Kids"
+  },
+  {
+    "channel_id": "182.dstv_com",
+    "name": "NatGeo Wild",
+    "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
+    "category": "Documentary"
   },
   {
     "channel_id": "342.dstv_com",
@@ -28,10 +28,17 @@
     "category": "Religious"
   },
   {
-    "channel_id": "117.dstv_com",
-    "name": "Universal TV",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118023.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png",
+    "channel_id": "403.dstv_com",
+    "name": "eNCA",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391863.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/ENH.png",
+    "category": "News"
+  },
+  {
+    "channel_id": "145.dstv_com",
+    "name": "kykNET & Kie",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
     "category": "Mzansi"
   },
   {
@@ -42,10 +49,45 @@
     "category": "Mzansi"
   },
   {
+    "channel_id": "193.dstv_com",
+    "name": "SABC 3 HD",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/1458487.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
+    "category": "Local"
+  },
+  {
+    "channel_id": "117.dstv_com",
+    "name": "Universal TV",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118023.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png",
+    "category": "Mzansi"
+  },
+  {
     "channel_id": "194.dstv_com",
     "name": "E TV",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391896.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDE.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "101.dstv_com",
+    "name": "M-Net",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDT.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "138.dstv_com",
+    "name": "E Movies",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391886.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E03.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "157.dstv_com",
+    "name": "Moja Love",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391810.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MOH.png",
     "category": "Mzansi"
   },
   {
@@ -63,46 +105,11 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "145.dstv_com",
-    "name": "kykNET & Kie",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "157.dstv_com",
-    "name": "Moja Love",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391810.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MOH.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "101.dstv_com",
-    "name": "M-Net",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDT.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "128.dstv_com",
     "name": "SS WWE",
     "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118032.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WWE.png",
     "category": "Sports"
-  },
-  {
-    "channel_id": "403.dstv_com",
-    "name": "eNCA",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391863.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/ENH.png",
-    "category": "News"
-  },
-  {
-    "channel_id": "138.dstv_com",
-    "name": "E Movies",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391886.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E03.png",
-    "category": "Mzansi"
   },
   {
     "channel_id": "163.dstv_com",
@@ -112,13 +119,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "193.dstv_com",
-    "name": "SABC 3 HD",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/1458487.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
-    "category": "Local"
-  },
-  {
     "channel_id": "195.dstv_com",
     "name": "E TV Extra",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391897.m3u8",
@@ -126,31 +126,10 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "205.dstv_com",
-    "name": "SS Football",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "201.dstv_com",
-    "name": "SS Grandstand",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "215.dstv_com",
     "name": "SS Motorsport",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102653.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E30.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "212.dstv_com",
-    "name": "SS Cricket",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
     "category": "Sports"
   },
   {
@@ -161,11 +140,18 @@
     "category": "Sports"
   },
   {
-    "channel_id": "112.dstv_com",
-    "name": "Studio Universal",
-    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734862.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SUH.png",
-    "category": "Mzansi"
+    "channel_id": "212.dstv_com",
+    "name": "SS Cricket",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "251.dstv_com",
+    "name": "Soweto TV",
+    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/STV.png",
+    "category": "Local"
   },
   {
     "channel_id": "261.dstv_com",
@@ -175,10 +161,10 @@
     "category": "Local"
   },
   {
-    "channel_id": "251.dstv_com",
-    "name": "Soweto TV",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/STV.png",
+    "channel_id": "262.dstv_com",
+    "name": "Tshwane TV",
+    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TSH.png",
     "category": "Local"
   },
   {
@@ -193,13 +179,6 @@
     "name": "Cape Town TV",
     "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/CTV.png",
-    "category": "Local"
-  },
-  {
-    "channel_id": "262.dstv_com",
-    "name": "Tshwane TV",
-    "streamUrl": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TSH.png",
     "category": "Local"
   }
 ]

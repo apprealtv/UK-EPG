@@ -523,5 +523,26 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
     "category": "Sports"
+  },
+  {
+    "channel_id": "205.dstv_com",
+    "name": "SS Football",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "201.dstv_com",
+    "name": "SS Grandstand",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "112.dstv_com",
+    "name": "Studio Universal",
+    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734862.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SUH.png",
+    "category": "Mzansi"
   }
 ]

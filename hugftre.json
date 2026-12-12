@@ -443,7 +443,7 @@
   {
     "channel_id": "191.dstv_com",
     "name": "SABC 1 HD",
-    "streamUrl": "https://api.bobtvafrica.site/v1/manual/live/121929/play.m3u8",
+    "streamUrl": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B1C.png",
     "category": "Local"
   },

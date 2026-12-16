@@ -525,20 +525,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "117.dstv_com",
-    "name": "Universal TV",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118023.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "205.dstv_com",
-    "name": "SS Football",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "206.dstv_com",
     "name": "SS Football Plus",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
@@ -609,13 +595,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "200.dstv_com",
-    "name": "SS Blits",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102638.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SSZ.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "138.dstv_com",
     "name": "E Movies",
     "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391886.m3u8",
@@ -644,10 +623,10 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "107.dstv_com",
-    "name": "M Stars",
-    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734834.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MCH.png",
+    "channel_id": "147.dstv_com",
+    "name": "VIA",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391804.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/VHD.png",
     "category": "Mzansi"
   }
 ]

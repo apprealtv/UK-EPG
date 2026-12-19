@@ -602,13 +602,6 @@
     "category": "Kids"
   },
   {
-    "channel_id": "163.dstv_com",
-    "name": "Mzansi WETHU",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391813.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/W30.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "207.dstv_com",
     "name": "SS Kickoff",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
@@ -637,10 +630,31 @@
     "category": "Sports"
   },
   {
-    "channel_id": "144.dstv_com",
-    "name": "KykNet",
-    "streamUrl": "http://line.krishkaz.com/live/GabrielPetrozziello/CD1551/1458484.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/KHD.png",
+    "channel_id": "101.dstv_com",
+    "name": "M-Net",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDT.png",
     "category": "Mzansi"
+  },
+  {
+    "channel_id": "147.dstv_com",
+    "name": "VIA",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391804.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/VHD.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "205.dstv_com",
+    "name": "SS Football",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "128.dstv_com",
+    "name": "SS WWE",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118032.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WWE.png",
+    "category": "Sports"
   }
 ]

@@ -1,17 +1,17 @@
 [
   {
-    "channel_id": "182.dstv_com",
-    "name": "NatGeo Wild",
-    "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
-    "category": "Documentary"
-  },
-  {
     "channel_id": "303.dstv_com",
     "name": "Disney Channel",
     "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
     "category": "Kids"
+  },
+  {
+    "channel_id": "182.dstv_com",
+    "name": "NatGeo Wild",
+    "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
+    "category": "Documentary"
   },
   {
     "channel_id": "181.dstv_com",
@@ -42,20 +42,6 @@
     "category": "NZ"
   },
   {
-    "channel_id": "211.dstv_com",
-    "name": "SS Rugby",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "Sky.Kids.HD.uk",
-    "name": "Sky Kids",
-    "streamUrl": "http://mag.tivi-one-iptv.net/live/UBS27X/54SDMF/1169090.m3u8",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1147.png",
-    "category": "Kids"
-  },
-  {
     "channel_id": "145.dstv_com",
     "name": "kykNET & Kie",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
@@ -68,5 +54,19 @@
     "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391813.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/W30.png",
     "category": "Mzansi"
+  },
+  {
+    "channel_id": "211.dstv_com",
+    "name": "SS Rugby",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "200.dstv_com",
+    "name": "SS Blits",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102638.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SSZ.png",
+    "category": "Sports"
   }
 ]

@@ -1,5 +1,12 @@
 [
   {
+    "channel_id": "181.dstv_com",
+    "name": "National Geographic Channel",
+    "streamUrl": "http://40.160.24.53/NAT_GEO/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WHD.png",
+    "category": "Documentary"
+  },
+  {
     "channel_id": "303.dstv_com",
     "name": "Disney Channel",
     "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
@@ -11,13 +18,6 @@
     "name": "NatGeo Wild",
     "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
-    "category": "Documentary"
-  },
-  {
-    "channel_id": "181.dstv_com",
-    "name": "National Geographic Channel",
-    "streamUrl": "http://40.160.24.53/NAT_GEO/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WHD.png",
     "category": "Documentary"
   },
   {
@@ -42,20 +42,6 @@
     "category": "NZ"
   },
   {
-    "channel_id": "145.dstv_com",
-    "name": "kykNET & Kie",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "163.dstv_com",
-    "name": "Mzansi WETHU",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391813.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/W30.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "211.dstv_com",
     "name": "SS Rugby",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
@@ -68,5 +54,26 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102638.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SSZ.png",
     "category": "Sports"
+  },
+  {
+    "channel_id": "161.dstv_com",
+    "name": "Mzansi Magic",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391811.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZH.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "207.dstv_com",
+    "name": "SS Kickoff",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "144.dstv_com",
+    "name": "KykNet",
+    "streamUrl": "http://line.krishkaz.com/live/GabrielPetrozziello/CD1551/1458484.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/KHD.png",
+    "category": "Mzansi"
   }
 ]

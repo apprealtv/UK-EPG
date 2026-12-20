@@ -189,13 +189,6 @@
     "category": "Local"
   },
   {
-    "channel_id": "203.dstv_com",
-    "name": "SS Premier League",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102642.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TS2.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "SkySp.PL.HD.uk",
     "name": "SKY SPORTS PREMIER LEAGUE",
     "streamUrl": "http://mag.tivi-one-iptv.net/live/UBS27X/54SDMF/394557.m3u8",
@@ -497,13 +490,6 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "201.dstv_com",
-    "name": "SS Grandstand",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "206.dstv_com",
     "name": "SS Football Plus",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
@@ -607,20 +593,6 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
     "category": "Sports"
-  },
-  {
-    "channel_id": "211.dstv_com",
-    "name": "SS Rugby",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "161.dstv_com",
-    "name": "Mzansi Magic",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391811.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZH.png",
-    "category": "Mzansi"
   },
   {
     "channel_id": "200.dstv_com",

@@ -198,21 +198,21 @@
   {
     "channel_id": "TNT.Sports.1.HD.uk",
     "name": "TNT SPORTS 1 UK",
-    "streamUrl": "http://mag.tivi-one-iptv.net/live/UBS27X/54SDMF/1311899.m3u8",
+    "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1311899.m3u8",
     "logo": "https://tv.assets.pressassociation.io/f55b110f-8046-5273-a249-badfe915e918.png",
     "category": "UK"
   },
   {
     "channel_id": "TNT.Sports.2.HD.uk",
     "name": "TNT SPORTS 2 UK",
-    "streamUrl": "http://mag.tivi-one-iptv.net/live/UBS27X/54SDMF/1311900.m3u8",
+    "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1311900.m3u8",
     "logo": "https://tv.assets.pressassociation.io/77f422fa-d4a2-5687-953c-34f4da7d8b91.png",
     "category": "UK"
   },
   {
     "channel_id": "Nick.Jr..HD.uk",
     "name": "Nick Jnr.",
-    "streamUrl": "http://mag.tivi-one-iptv.net/live/UBS27X/54SDMF/1169092.m3u8",
+    "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1169092.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4039.png",
     "category": "Kids"
   },

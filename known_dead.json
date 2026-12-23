@@ -7,13 +7,6 @@
     "category": "Documentary"
   },
   {
-    "channel_id": "303.dstv_com",
-    "name": "Disney Channel",
-    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
-    "category": "Kids"
-  },
-  {
     "channel_id": "181.dstv_com",
     "name": "National Geographic Channel",
     "streamUrl": "http://40.160.24.53/NAT_GEO/index.m3u8",
@@ -21,18 +14,11 @@
     "category": "Documentary"
   },
   {
-    "channel_id": "191.dstv_com",
-    "name": "SABC 1 HD",
-    "streamUrl": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B1C.png",
-    "category": "Local"
-  },
-  {
-    "channel_id": "193.dstv_com",
-    "name": "SABC 3 HD",
-    "streamUrl": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
-    "category": "Local"
+    "channel_id": "303.dstv_com",
+    "name": "Disney Channel",
+    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
+    "category": "Kids"
   },
   {
     "channel_id": "342.dstv_com",
@@ -42,10 +28,10 @@
     "category": "Religious"
   },
   {
-    "channel_id": "192.dstv_com",
-    "name": "SABC 2 HD",
-    "streamUrl": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B2C.png",
+    "channel_id": "191.dstv_com",
+    "name": "SABC 1 HD",
+    "streamUrl": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B1C.png",
     "category": "Local"
   },
   {
@@ -56,31 +42,31 @@
     "category": "NZ"
   },
   {
-    "channel_id": "215.dstv_com",
-    "name": "SS Motorsport",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102653.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E30.png",
+    "channel_id": "193.dstv_com",
+    "name": "SABC 3 HD",
+    "streamUrl": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
+    "category": "Local"
+  },
+  {
+    "channel_id": "211.dstv_com",
+    "name": "SS Rugby",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
     "category": "Sports"
   },
   {
-    "channel_id": "194.dstv_com",
-    "name": "E TV",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391896.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDE.png",
-    "category": "Mzansi"
+    "channel_id": "192.dstv_com",
+    "name": "SABC 2 HD",
+    "streamUrl": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B2C.png",
+    "category": "Local"
   },
   {
     "channel_id": "203.dstv_com",
     "name": "SS Premier League",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102642.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TS2.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "201.dstv_com",
-    "name": "SS Grandstand",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
     "category": "Sports"
   },
   {
@@ -91,18 +77,11 @@
     "category": "Sports"
   },
   {
-    "channel_id": "403.dstv_com",
-    "name": "eNCA",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391863.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/ENH.png",
-    "category": "News"
-  },
-  {
-    "channel_id": "209.dstv_com",
-    "name": "SS Action",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD7.png",
-    "category": "Sports"
+    "channel_id": "194.dstv_com",
+    "name": "E TV",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391896.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDE.png",
+    "category": "Mzansi"
   },
   {
     "channel_id": "208.dstv_com",
@@ -112,10 +91,24 @@
     "category": "Sports"
   },
   {
-    "channel_id": "211.dstv_com",
-    "name": "SS Rugby",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
+    "channel_id": "201.dstv_com",
+    "name": "SS Grandstand",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "209.dstv_com",
+    "name": "SS Action",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD7.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "215.dstv_com",
+    "name": "SS Motorsport",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102653.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E30.png",
     "category": "Sports"
   },
   {
@@ -131,6 +124,13 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/9HD.png",
     "category": "Sports"
+  },
+  {
+    "channel_id": "403.dstv_com",
+    "name": "eNCA",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391863.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/ENH.png",
+    "category": "News"
   },
   {
     "channel_id": "138.dstv_com",
@@ -196,17 +196,17 @@
     "category": "Sports"
   },
   {
-    "channel_id": "101.dstv_com",
-    "name": "M-Net",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDT.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "163.dstv_com",
     "name": "Mzansi WETHU",
     "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391813.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/W30.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "101.dstv_com",
+    "name": "M-Net",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDT.png",
     "category": "Mzansi"
   },
   {
@@ -217,17 +217,17 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "161.dstv_com",
-    "name": "Mzansi Magic",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391811.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZH.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "144.dstv_com",
     "name": "KykNet",
     "streamUrl": "http://line.krishkaz.com/live/GabrielPetrozziello/CD1551/1458484.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/KHD.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "161.dstv_com",
+    "name": "Mzansi Magic",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391811.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZH.png",
     "category": "Mzansi"
   }
 ]

@@ -1,17 +1,17 @@
 [
   {
-    "channel_id": "182.dstv_com",
-    "name": "NatGeo Wild",
-    "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
-    "category": "Documentary"
-  },
-  {
     "channel_id": "303.dstv_com",
     "name": "Disney Channel",
     "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
     "category": "Kids"
+  },
+  {
+    "channel_id": "182.dstv_com",
+    "name": "NatGeo Wild",
+    "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
+    "category": "Documentary"
   },
   {
     "channel_id": "181.dstv_com",
@@ -28,25 +28,11 @@
     "category": "Religious"
   },
   {
-    "channel_id": "192.dstv_com",
-    "name": "SABC 2 HD",
-    "streamUrl": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B2C.png",
-    "category": "Local"
-  },
-  {
     "channel_id": "353",
     "name": "Sky Sport Select NZ",
     "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809380.m3u8",
     "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19162459-6l4cdhhnoojtrvez.png",
     "category": "NZ"
-  },
-  {
-    "channel_id": "193.dstv_com",
-    "name": "SABC 3 HD",
-    "streamUrl": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
-    "category": "Local"
   },
   {
     "channel_id": "191.dstv_com",
@@ -56,24 +42,17 @@
     "category": "Local"
   },
   {
-    "channel_id": "207.dstv_com",
-    "name": "SS Kickoff",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
-    "category": "Sports"
+    "channel_id": "193.dstv_com",
+    "name": "SABC 3 HD",
+    "streamUrl": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
+    "category": "Local"
   },
   {
-    "channel_id": "144.dstv_com",
-    "name": "KykNet",
-    "streamUrl": "http://line.krishkaz.com/live/GabrielPetrozziello/CD1551/1458484.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/KHD.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "212.dstv_com",
-    "name": "SS Cricket",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
-    "category": "Sports"
+    "channel_id": "192.dstv_com",
+    "name": "SABC 2 HD",
+    "streamUrl": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B2C.png",
+    "category": "Local"
   }
 ]

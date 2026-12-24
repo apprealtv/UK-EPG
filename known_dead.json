@@ -1,17 +1,17 @@
 [
   {
-    "channel_id": "303.dstv_com",
-    "name": "Disney Channel",
-    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
-    "category": "Kids"
-  },
-  {
     "channel_id": "182.dstv_com",
     "name": "NatGeo Wild",
     "streamUrl": "http://40.160.24.53/NAT_GEO_WILD/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png",
     "category": "Documentary"
+  },
+  {
+    "channel_id": "303.dstv_com",
+    "name": "Disney Channel",
+    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
+    "category": "Kids"
   },
   {
     "channel_id": "181.dstv_com",
@@ -21,18 +21,11 @@
     "category": "Documentary"
   },
   {
-    "channel_id": "342.dstv_com",
-    "name": "Day Star",
-    "streamUrl": "https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/ApFvejWjRVUzPbyYzS8d9g/1776816000/master_mpegts.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/DW5.png",
-    "category": "Religious"
-  },
-  {
-    "channel_id": "353",
-    "name": "Sky Sport Select NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809380.m3u8",
-    "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19162459-6l4cdhhnoojtrvez.png",
-    "category": "NZ"
+    "channel_id": "192.dstv_com",
+    "name": "SABC 2 HD",
+    "streamUrl": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B2C.png",
+    "category": "Local"
   },
   {
     "channel_id": "191.dstv_com",
@@ -49,10 +42,31 @@
     "category": "Local"
   },
   {
-    "channel_id": "192.dstv_com",
-    "name": "SABC 2 HD",
-    "streamUrl": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B2C.png",
-    "category": "Local"
+    "channel_id": "342.dstv_com",
+    "name": "Day Star",
+    "streamUrl": "https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/ApFvejWjRVUzPbyYzS8d9g/1776816000/master_mpegts.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/DW5.png",
+    "category": "Religious"
+  },
+  {
+    "channel_id": "353",
+    "name": "Sky Sport Select NZ",
+    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809380.m3u8",
+    "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19162459-6l4cdhhnoojtrvez.png",
+    "category": "NZ"
+  },
+  {
+    "channel_id": "195.dstv_com",
+    "name": "E TV Extra",
+    "streamUrl": "https://eextra-hls-cpt.etv.cdb.cdn.orange.com/app/eextraloop/ts:index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E01.png",
+    "category": "Mzansi"
+  },
+  {
+    "channel_id": "194.dstv_com",
+    "name": "E TV",
+    "streamUrl": "https://etv-hls-cpt.etv.cdb.cdn.orange.com/app/loop/ts:index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDE.png",
+    "category": "Mzansi"
   }
 ]

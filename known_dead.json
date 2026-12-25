@@ -1,17 +1,17 @@
 [
   {
-    "channel_id": "303.dstv_com",
-    "name": "Disney Channel",
-    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
-    "category": "Kids"
-  },
-  {
     "channel_id": "181.dstv_com",
     "name": "National Geographic Channel",
     "streamUrl": "http://40.160.24.53/NAT_GEO/index.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WHD.png",
     "category": "Documentary"
+  },
+  {
+    "channel_id": "303.dstv_com",
+    "name": "Disney Channel",
+    "streamUrl": "http://40.160.24.52/Disney_Channel_HD/index.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SO8.png",
+    "category": "Kids"
   },
   {
     "channel_id": "182.dstv_com",
@@ -21,13 +21,6 @@
     "category": "Documentary"
   },
   {
-    "channel_id": "193.dstv_com",
-    "name": "SABC 3 HD",
-    "streamUrl": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
-    "category": "Local"
-  },
-  {
     "channel_id": "342.dstv_com",
     "name": "Day Star",
     "streamUrl": "https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/ApFvejWjRVUzPbyYzS8d9g/1776816000/master_mpegts.m3u8",
@@ -35,11 +28,18 @@
     "category": "Religious"
   },
   {
-    "channel_id": "353",
-    "name": "Sky Sport Select NZ",
-    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809380.m3u8",
-    "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19162459-6l4cdhhnoojtrvez.png",
-    "category": "NZ"
+    "channel_id": "191.dstv_com",
+    "name": "SABC 1 HD",
+    "streamUrl": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B1C.png",
+    "category": "Local"
+  },
+  {
+    "channel_id": "193.dstv_com",
+    "name": "SABC 3 HD",
+    "streamUrl": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B3C.png",
+    "category": "Local"
   },
   {
     "channel_id": "192.dstv_com",
@@ -49,11 +49,11 @@
     "category": "Local"
   },
   {
-    "channel_id": "191.dstv_com",
-    "name": "SABC 1 HD",
-    "streamUrl": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/B1C.png",
-    "category": "Local"
+    "channel_id": "353",
+    "name": "Sky Sport Select NZ",
+    "streamUrl": "http://line.znn8.xyz/live/12PUBV/HD4FGR/809380.m3u8",
+    "logo": "https://img.dge-prod.dicelaboratory.com/original/2022/07/19162459-6l4cdhhnoojtrvez.png",
+    "category": "NZ"
   },
   {
     "channel_id": "194.dstv_com",
@@ -70,73 +70,10 @@
     "category": "Mzansi"
   },
   {
-    "channel_id": "101.dstv_com",
-    "name": "M-Net",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HDT.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "163.dstv_com",
-    "name": "Mzansi WETHU",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391813.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/W30.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "206.dstv_com",
-    "name": "SS Football Plus",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/9HD.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "205.dstv_com",
-    "name": "SS Football",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "117.dstv_com",
-    "name": "Universal TV",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118023.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "161.dstv_com",
-    "name": "Mzansi Magic",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391811.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZH.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "145.dstv_com",
-    "name": "kykNET & Kie",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "207.dstv_com",
-    "name": "SS Kickoff",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "144.dstv_com",
-    "name": "KykNet",
-    "streamUrl": "http://line.krishkaz.com/live/GabrielPetrozziello/CD1551/1458484.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/KHD.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "112.dstv_com",
-    "name": "Studio Universal",
-    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734862.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SUH.png",
+    "channel_id": "147.dstv_com",
+    "name": "VIA",
+    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391804.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/VHD.png",
     "category": "Mzansi"
   }
 ]

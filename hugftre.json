@@ -518,13 +518,6 @@
     "category": "Kids"
   },
   {
-    "channel_id": "145.dstv_com",
-    "name": "kykNET & Kie",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "212.dstv_com",
     "name": "SS Cricket",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
@@ -536,20 +529,6 @@
     "name": "SS Kickoff",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "205.dstv_com",
-    "name": "SS Football",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
-    "category": "Sports"
-  },
-  {
-    "channel_id": "206.dstv_com",
-    "name": "SS Football Plus",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102644.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/9HD.png",
     "category": "Sports"
   },
   {

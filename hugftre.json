@@ -329,13 +329,6 @@
     "category": "Kids"
   },
   {
-    "channel_id": "133.dstv_com",
-    "name": "Novelas",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/98432.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/630.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "SkySp.Golf.HD.uk",
     "name": "Sky Sports Golf UK",
     "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1198277.m3u8",
@@ -469,13 +462,6 @@
     "category": "Sports"
   },
   {
-    "channel_id": "128.dstv_com",
-    "name": "SS WWE",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118032.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/WWE.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "211.dstv_com",
     "name": "SS Rugby",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
@@ -504,13 +490,6 @@
     "category": "Sports"
   },
   {
-    "channel_id": "138.dstv_com",
-    "name": "E Movies",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391886.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E03.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "208.dstv_com",
     "name": "SS Africa",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102645.m3u8",
@@ -523,13 +502,6 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535550.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH2.png",
     "category": "Sports"
-  },
-  {
-    "channel_id": "140.dstv_com",
-    "name": "E Movies Extra",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391887.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E05.png",
-    "category": "Mzansi"
   },
   {
     "channel_id": "332.dstv_com",
@@ -546,27 +518,6 @@
     "category": "Kids"
   },
   {
-    "channel_id": "147.dstv_com",
-    "name": "VIA",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391804.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/VHD.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "161.dstv_com",
-    "name": "Mzansi Magic",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391811.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZH.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "163.dstv_com",
-    "name": "Mzansi WETHU",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391813.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/W30.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "145.dstv_com",
     "name": "kykNET & Kie",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
@@ -581,20 +532,6 @@
     "category": "Sports"
   },
   {
-    "channel_id": "157.dstv_com",
-    "name": "Moja Love",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391810.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MOH.png",
-    "category": "Mzansi"
-  },
-  {
-    "channel_id": "403.dstv_com",
-    "name": "eNCA",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/391863.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/ENH.png",
-    "category": "News"
-  },
-  {
     "channel_id": "207.dstv_com",
     "name": "SS Kickoff",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
@@ -607,13 +544,6 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
     "category": "Sports"
-  },
-  {
-    "channel_id": "117.dstv_com",
-    "name": "Universal TV",
-    "streamUrl": "http://line.zee-ott.xyz/live/fatmirberishaiptv/F368D6/118023.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png",
-    "category": "Mzansi"
   },
   {
     "channel_id": "206.dstv_com",

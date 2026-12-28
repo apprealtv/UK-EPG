@@ -497,13 +497,6 @@
     "category": "Kids"
   },
   {
-    "channel_id": "207.dstv_com",
-    "name": "SS Kickoff",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "101.dstv_com",
     "name": "M-Net",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/391774.m3u8",

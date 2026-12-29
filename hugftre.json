@@ -544,5 +544,40 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102646.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD5.png",
     "category": "Sports"
+  },
+  {
+    "channel_id": "203.dstv_com",
+    "name": "SS Premier League",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102642.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TS2.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "211.dstv_com",
+    "name": "SS Rugby",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "209.dstv_com",
+    "name": "SS Action",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/HD7.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "201.dstv_com",
+    "name": "SS Grandstand",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "145.dstv_com",
+    "name": "kykNET & Kie",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
+    "category": "Mzansi"
   }
 ]

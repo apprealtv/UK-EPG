@@ -441,13 +441,6 @@
     "category": "NZ"
   },
   {
-    "channel_id": "LFCTV.HD.uk",
-    "name": "LFCTV HD",
-    "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/827987.m3u8",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3845.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "215.dstv_com",
     "name": "SS Motorsport",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102653.m3u8",
@@ -572,12 +565,5 @@
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535551.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SH4.png",
     "category": "Sports"
-  },
-  {
-    "channel_id": "145.dstv_com",
-    "name": "kykNET & Kie",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938A/391802.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/K30.png",
-    "category": "Mzansi"
   }
 ]

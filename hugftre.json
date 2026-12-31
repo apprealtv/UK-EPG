@@ -434,13 +434,6 @@
     "category": "NZ"
   },
   {
-    "channel_id": "215.dstv_com",
-    "name": "SS Motorsport",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102653.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/E30.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "332.dstv_com",
     "name": "Trace Gospel",
     "streamUrl": "https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8",
@@ -469,13 +462,6 @@
     "category": "Sports"
   },
   {
-    "channel_id": "211.dstv_com",
-    "name": "SS Rugby",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "209.dstv_com",
     "name": "SS Action",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/535549.m3u8",
@@ -497,17 +483,17 @@
     "category": "Sports"
   },
   {
-    "channel_id": "205.dstv_com",
-    "name": "SS Football",
-    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
-    "category": "Sports"
-  },
-  {
     "channel_id": "TNT.Sports.4.HD.uk",
     "name": "TNT SPORTS 4 UK",
     "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1311902.m3u8",
     "logo": "https://tv.assets.pressassociation.io/056d00c0-1629-5388-857c-f1a9ebdec5b8.png",
     "category": "UK"
+  },
+  {
+    "channel_id": "212.dstv_com",
+    "name": "SS Cricket",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
+    "category": "Sports"
   }
 ]

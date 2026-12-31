@@ -495,5 +495,19 @@
     "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/827987.m3u8",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3845.png",
     "category": "Sports"
+  },
+  {
+    "channel_id": "205.dstv_com",
+    "name": "SS Football",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102643.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MSH.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "TNT.Sports.4.HD.uk",
+    "name": "TNT SPORTS 4 UK",
+    "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1311902.m3u8",
+    "logo": "https://tv.assets.pressassociation.io/056d00c0-1629-5388-857c-f1a9ebdec5b8.png",
+    "category": "UK"
   }
 ]

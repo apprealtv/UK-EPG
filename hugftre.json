@@ -294,13 +294,6 @@
     "category": "UK"
   },
   {
-    "channel_id": "Premier.Sports.1.HD.uk",
-    "name": "Premier Sports 1",
-    "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/827990.m3u8",
-    "logo": "https://cdn.tv-guide.future.sensi.link/images/channel/02fe4bd6-cea9-5696-8025-d81cdb571639/logo.png",
-    "category": "UK"
-  },
-  {
     "channel_id": "Boomerang.HD.uk",
     "name": "Boomerang",
     "streamUrl": "http://line.tvprime.ovh/live/69NB8H/DZJRSY/1169094.m3u8",
@@ -448,13 +441,6 @@
     "category": "Kids"
   },
   {
-    "channel_id": "108.dstv_com",
-    "name": "M Legends",
-    "streamUrl": "http://9paday.wtf:8080/live/mallenmufc94/jsykptp/2734835.m3u8",
-    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/MZE.png",
-    "category": "Mzansi"
-  },
-  {
     "channel_id": "203.dstv_com",
     "name": "SS Premier League",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102642.m3u8",
@@ -494,6 +480,13 @@
     "name": "SS Cricket",
     "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102647.m3u8",
     "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/12H.png",
+    "category": "Sports"
+  },
+  {
+    "channel_id": "211.dstv_com",
+    "name": "SS Rugby",
+    "streamUrl": "http://line.tmpes.com/live/Omar022025/A655938a/102648.m3u8",
+    "logo": "https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/A11.png",
     "category": "Sports"
   }
 ]
